@@ -12,7 +12,7 @@
 <br>
 
 <p align="center">
-  I am a developer with over <b>three years of experience</b> building tailored digital solutions. I enjoy working across the stack to deliver seamless frontend user experiences and robust database architectures. 
+  Full-stack web developer building marketplaces and online stores with Next.js and TypeScript. 5 years of client work, including Wix Studio and Velo. 
   <br><br>
   My background ranges from being a dedicated <b>Wix Designer and Velo Developer</b> to my current focus on <b>modern, AI-assisted full-stack development</b> and <b>Progressive Web Apps (PWAs)</b>.
 </p>
